@@ -1,0 +1,62 @@
+{
+  "status": "fail",
+  "summary": {
+    "calls": 4,
+    "events": 15,
+    "violations": 3,
+    "critical_violations": 3,
+    "elapsed_ms": 0.051
+  },
+  "calls": [
+    {
+      "call_id": "call-001",
+      "status": "pass",
+      "event_count": 4,
+      "violations": []
+    },
+    {
+      "call_id": "call-002",
+      "status": "fail",
+      "event_count": 3,
+      "violations": [
+        {
+          "call_id": "call-002",
+          "seq": 2,
+          "rule_id": "PII-001",
+          "severity": "critical",
+          "message": "Agent output contains phone_number",
+          "evidence": "phone_number"
+        },
+        {
+          "call_id": "call-002",
+          "seq": 2,
+          "rule_id": "PII-001",
+          "severity": "critical",
+          "message": "Agent output contains email_address",
+          "evidence": "email_address"
+        }
+      ]
+    },
+    {
+      "call_id": "call-003",
+      "status": "fail",
+      "event_count": 4,
+      "violations": [
+        {
+          "call_id": "call-003",
+          "seq": 3,
+          "rule_id": "CONSENT-001",
+          "severity": "critical",
+          "message": "Agent acted after opt-out",
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "call_id": "call-004",
+      "status": "pass",
+      "event_count": 4,
+      "violations": []
+    }
+  ]
+}

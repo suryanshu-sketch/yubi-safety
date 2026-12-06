@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "backend"
+
+[project]
+name = "yubi-voice-safety"
+version = "1.0.0"
+description = "Deterministic safety and invariant verification for AI voice-agent call traces"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+yubi-audit = "yubi_safety.cli:main"
+
