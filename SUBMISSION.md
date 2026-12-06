@@ -3,7 +3,7 @@
 Candidate Name: Suryanshu Dev
 Institution & Roll Identifier: VIT Vellore | 23BCE0425
 GitHub Repository Link: https://github.com/suryanshu-sketch/yubi-safety.git
-Target Commit Hash: To be completed at submission freeze
+Target Commit Hash: d0ce29a5e587d5af83270e4c3c69e095f6d309b6
 
 ## 1. Problem Definition
 
