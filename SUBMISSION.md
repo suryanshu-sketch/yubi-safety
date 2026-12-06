@@ -1,8 +1,8 @@
 # Problem 4 - AI Voice Agent Safety & Invariant Verification
 
-Candidate Name: To be completed  
-Institution & Roll Identifier: VIT | To be completed  
-GitHub Repository Link: To be completed  
+Candidate Name: Suryanshu Dev
+Institution & Roll Identifier: VIT Vellore | 23BCE0425
+GitHub Repository Link: https://github.com/suryanshu-sketch/yubi-safety.git
 Target Commit Hash: To be completed at submission freeze
 
 ## 1. Problem Definition
